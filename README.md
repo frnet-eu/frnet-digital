@@ -1,6 +1,3 @@
-
-![FRNET Digital](https://capsule-render.vercel.app/api?type=rect&color=F97316&height=150&section=header&text=FRNET%20Digital&fontSize=50&fontColor=FFFFFF)
-
 # FRNET Digital (FRNET)
 
 ![Ethereum](https://img.shields.io/badge/Blockchain-Ethereum-627EEA?style=for-the-badge&logo=ethereum)
