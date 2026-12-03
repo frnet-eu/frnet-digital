@@ -182,6 +182,4 @@ FRNET Digital is a technology project. This documentation does not constitute an
 
 Released under the MIT License.
 
-Copyright © 2026 FRNET
-
-![FRNET](https://capsule-render.vercel.app/api?type=rect&color=F97316&height=60&section=footer&text=FRNET.EU&fontSize=20&fontColor=FFFFFF)
+Copyright © 2026 [Frnet.eu](https://frnet.eu)
